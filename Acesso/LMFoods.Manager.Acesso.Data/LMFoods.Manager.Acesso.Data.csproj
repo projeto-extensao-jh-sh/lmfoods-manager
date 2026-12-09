@@ -11,4 +11,14 @@
 		<EmbeddedResource Include="Seeds\*.sql" />
 	</ItemGroup>
 
+	<ItemGroup>
+		<ProjectReference Include="..\LMFoods.Manager.Acesso\LMFoods.Manager.Acesso.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<!-- Os repositórios são internal: só os testes enxergam eles -->
+		<InternalsVisibleTo Include="LMFoods.Manager.Acesso.Tests" />
+	</ItemGroup>
+	
+
 </Project>
